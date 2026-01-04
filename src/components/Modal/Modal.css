@@ -1,0 +1,67 @@
+.create-modal-body {
+  padding: 20px;
+  height: 650px;
+  overflow-x: auto;
+  box-sizing: content-box;
+
+  form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    input,
+    textarea {
+      width: 100%;
+      border: 1px solid #383838;
+      padding: 10px;
+      border-radius: 10px;
+    }
+  }
+}
+.upload-file {
+  border: 1px solid orange;
+  padding: 20px;
+  box-sizing: content-box;
+  border-radius: 20px;
+  text-align: center;
+  cursor: pointer;
+
+  label {
+    width: 100%;
+  }
+}
+
+.upload-file input {
+  display: none !important;
+  display: block;
+}
+.create-btn {
+  background-color: #4150f7;
+  padding: 10px;
+  border-radius: 20px;
+  transition: all 0.3s ease-in;
+}
+.create-btn:active {
+  transform: scale(0.9);
+}
+.crose-btn {
+  width: 15px;
+  height: 15px;
+  border-radius: 50px;
+  background: #383838;
+  padding: 7px;
+  box-sizing: content-box;
+  line-height: 15px;
+  transition: all 0.1s ease-in;
+}
+.crose-btn:active {
+  transform: scale(0.9);
+}
+.preview-item img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  /* display: none; */
+}

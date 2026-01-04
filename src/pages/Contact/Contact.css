@@ -1,0 +1,63 @@
+/* form {
+  gap: 20px;
+}
+
+input {
+  outline: 1px solid #ddd;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+button {
+  border: 1px solid coral;
+  padding: 5px 15px;
+  border-radius: 5px;
+  background: coral;
+  color: #fff;
+}
+label {
+  font-size: 50px;
+}
+
+.preview-section {
+  display: flex;
+  gap: 20px;
+
+  .preview-item {
+    width: 220px;
+    height: 220px;
+
+    position: relative;
+  }
+  .preview-item:hover span {
+    opacity: 1;
+  }
+  img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  span {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: aqua;
+
+    width: 20px;
+    height: 20px;
+    padding: 10px;
+    box-sizing: content-box;
+    border-radius: 50px;
+    display: block;
+    font-size: 20px;
+    line-height: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    opacity: 0.1;
+    transition: all ease-in 0.3s;
+  }
+  span:active {
+    transform: scale(0.7);
+  }
+} */
